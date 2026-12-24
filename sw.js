@@ -1,4 +1,4 @@
-const CACHE = "hangugeo-v48";
+const CACHE = "hangugeo-v49";
 const AUDIO_CACHE = "hangugeo-audio"; // separata: gli audio non si riscaricano a ogni nuova versione
 const IMG_CACHE = "hangugeo-arete-img"; // separata: immagini di ARETE (statue/, esercizi/) messe dall'utente
 const FILES = ["./", "index.html", "style.css","korea.css", "data.js", "lessons.js", "units.js", "path.js", "progress.js", "app.js", "ripasso.js", "letture.js", "extra.js", "layout.js","grammatica.js","installa.js", "forget.js", "infinito.js", "manifest.webmanifest", "icon-192.png","icon-512.png"];
