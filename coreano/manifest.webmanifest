@@ -1,0 +1,19 @@
+{
+ "name": "한국어 · Impara il coreano",
+ "short_name": "한국어",
+ "description": "Impara il coreano con flashcard, quiz e alfabeto. Funziona offline.",
+ "lang": "it",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f6f8fc",
+ "theme_color": "#0d5eaf",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
