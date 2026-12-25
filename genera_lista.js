@@ -30,6 +30,8 @@ for (const line of s.split("\n")) {
   if (p.length === 4) add(p[2]);
 }
 
+for (const m of fs.readFileSync("storia.js", "utf8").matchAll(/^(?:const \w+ = parse\(`)?#[^|\n]+\|([^|\n]+)\|/gm)) add(m[1]);
+
 fs.mkdirSync("audio", { recursive: true });
 const lista = {};
 [...texts].sort().forEach((t) => { lista[t] = crypto.createHash("sha1").update(t).digest("hex").slice(0, 10) + ".mp3"; });

@@ -1,7 +1,7 @@
-const CACHE = "hangugeo-v54";
+const CACHE = "hangugeo-v55";
 const AUDIO_CACHE = "hangugeo-audio"; // separata: gli audio non si riscaricano a ogni nuova versione
 const IMG_CACHE = "hangugeo-arete-img"; // separata: immagini di ARETE (statue/, esercizi/) messe dall'utente
-const FILES = ["./", "index.html", "style.css","korea.css", "data.js", "lessons.js", "units.js", "path.js", "progress.js", "app.js", "ripasso.js", "letture.js", "extra.js", "layout.js","grammatica.js","frequenti.js","letteratura.js","scoperta.js","installa.js", "forget.js", "infinito.js", "manifest.webmanifest", "icon-192.png","icon-512.png"];
+const FILES = ["./", "index.html", "style.css","korea.css", "data.js", "lessons.js", "units.js", "path.js", "progress.js", "app.js", "ripasso.js", "letture.js", "extra.js", "layout.js","grammatica.js","frequenti.js","letteratura.js","scoperta.js","storia.js","installa.js", "forget.js", "infinito.js", "manifest.webmanifest", "icon-192.png","icon-512.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((file) => new Request(file, { cache: "reload" })))).then(() => self.skipWaiting()));
