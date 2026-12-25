@@ -45,6 +45,15 @@ Poi apri `http://localhost:8000`.
 | `style.css`, `korea.css` | Stile di base e tema coreano |
 | `sw.js`, `manifest.webmanifest` | Uso offline e installazione |
 
+## Audio registrati
+
+```bash
+pip install -U edge-tts
+python genera_audio.py
+```
+
+Se cambi i contenuti, prima esegui `node genera_lista.js`.
+
 ## Modifiche
 
 Nelle lezioni ogni riga è `[coreano, pronuncia, italiano]`. Dopo aver modificato un file, aumenta il numero di versione della cache in `sw.js`, così il telefono scarica l’aggiornamento.
@@ -58,6 +67,5 @@ Nelle lezioni ogni riga è `[coreano, pronuncia, italiano]`. Dopo aver modificat
 ## Da fare
 
 - Esercizio di composizione delle sillabe
-- File audio
 - Tastiera coreana a schermo
 - Punteggi di verbi e particelle nei Progressi
